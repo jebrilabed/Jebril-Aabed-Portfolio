@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Manrope, Inter, Space_Grotesk } from "next/font/google";
+import { Manrope, IBM_Plex_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
@@ -9,25 +9,27 @@ const manrope = Manrope({
   display: "swap",
 });
 
-const inter = Inter({
-  variable: "--font-inter",
+const ibmPlexSans = IBM_Plex_Sans({
+  variable: "--font-ibm-plex-sans",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jebril-aabed-portfolio.vercel.app"),
   title: {
-    default: "Jebril Aabed | Software Developer & AI Integration",
+    default: "Jebril Aabed | Web Developer (MERN Stack) & AI Engineer",
     template: "%s | Jebril Aabed",
   },
-  description: "Jebril Aabed - Frontend Developer specializing in React.js, Next.js, and TypeScript, with hands-on experience in RESTful APIs, FastAPI, PostgreSQL, and AI integration (Gemini, LangChain, RAG).",
+  description: "Jebril Aabed - Web Developer (MERN Stack) & AI Engineer specializing in MongoDB, Express.js, React.js, Node.js, Next.js, TypeScript, and AI integration (Gemini, LangChain, RAG).",
   keywords: [
     "Software Developer",
     "Frontend Developer",
@@ -50,8 +52,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://jebril-aabed-portfolio.vercel.app",
-    title: "Jebril Aabed | Software Developer & AI Integration",
-    description: "Frontend Developer specializing in React.js, Next.js, and TypeScript, with hands-on experience in RESTful APIs, FastAPI, and AI integration (Gemini, LangChain, RAG).",
+    title: "Jebril Aabed | Web Developer (MERN Stack) & AI Engineer",
+    description: "Web Developer (MERN Stack) & AI Engineer specializing in MongoDB, Express.js, React.js, Node.js, Next.js, TypeScript, and AI integration (Gemini, LangChain, RAG).",
     siteName: "Jebril Aabed Portfolio",
     images: [
       {
@@ -64,8 +66,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jebril Aabed | Software Developer & AI Integration",
-    description: "Frontend Developer specializing in React.js, Next.js, and TypeScript, with hands-on experience in RESTful APIs, FastAPI, and AI integration (Gemini, LangChain, RAG).",
+    title: "Jebril Aabed | Web Developer (MERN Stack) & AI Engineer",
+    description: "Web Developer (MERN Stack) & AI Engineer specializing in MongoDB, Express.js, React.js, Node.js, Next.js, TypeScript, and AI integration (Gemini, LangChain, RAG).",
     images: ["/projects/protofolio.png"],
   },
   robots: {
@@ -132,7 +134,7 @@ export default function RootLayout({
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" />
       </head>
-      <body suppressHydrationWarning className={`${manrope.variable} ${inter.variable} ${spaceGrotesk.variable} min-h-full flex flex-col bg-background text-foreground overflow-x-hidden`}>
+      <body suppressHydrationWarning className={`${manrope.variable} ${ibmPlexSans.variable} ${jetbrainsMono.variable} min-h-full flex flex-col bg-background text-foreground overflow-x-hidden`}>
         {/* <DevelopmentNotice /> */}
         <ThemeProvider>
           {children}

@@ -1,7 +1,7 @@
 export const portfolioData = {
   name: "Jebril Aabed",
-  role: "Software Developer | Next.js, React & AI Integration",
-  bio: "Software Developer specializing in React.js, Next.js, and TypeScript, with hands-on experience building responsive web applications, e-commerce platforms, and user-focused interfaces. Experienced in integrating RESTful APIs, authentication, and database-backed services using FastAPI, PostgreSQL, Prisma, and Supabase. Familiar with AI integration and RAG workflows using Gemini, LangChain, and ChromaDB. Focused on clean code, reusable components, responsive design, and delivering maintainable, high-quality web applications.",
+  role: "Web Developer (MERN Stack) & AI Engineer",
+  bio: "Web Developer (MERN Stack) & AI Engineer specializing in MongoDB, Express.js, React.js, Node.js, Next.js, and TypeScript. Experienced in building scalable full-stack web applications, RESTful APIs, and database-backed services alongside FastAPI, PostgreSQL, Prisma, and Supabase. Focused on engineering intelligent AI solutions and RAG workflows using Google Gemini, LangChain, and ChromaDB—combining clean architecture, responsive UI, and production-grade performance.",
   email: "jebrilaabed@gmail.com",
   phone: "+972 593-478-714",
   location: "Gaza, Palestine",
@@ -14,6 +14,9 @@ export const portfolioData = {
   skills: [
     "Next.js",
     "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
     "TypeScript",
     "JavaScript (ES6+)",
     "Python",
@@ -43,6 +46,9 @@ export const portfolioData = {
       "Responsive Design",
     ],
     backendAndAi: [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
       "Python",
       "FastAPI",
       "Google Gemini",

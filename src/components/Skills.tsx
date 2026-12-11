@@ -12,6 +12,9 @@ const skillIcons: Record<string, string> = {
   "HTML5 & CSS3": "code",
   "Responsive Design": "devices",
   "FastAPI": "bolt",
+  "Node.js": "dns",
+  "Express.js": "route",
+  "MongoDB": "storage",
   "Python": "terminal",
   "Google Gemini": "auto_awesome",
   "LangChain": "link",
@@ -37,6 +40,9 @@ const doubledFrontend = [...frontendSkills, ...frontendSkills, ...frontendSkills
 
 // Row 2: AI, Backend & Databases (scrolls right)
 const backendAiSkills = [
+  "Node.js",
+  "Express.js",
+  "MongoDB",
   "FastAPI",
   "Python",
   "Google Gemini",
@@ -86,7 +92,7 @@ export default function Skills() {
             className="font-headline text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-foreground leading-none uppercase"
           >
             MODERN STACK &   <br />
-            <span className="text-primary drop-shadow-[0_0_15px_rgba(196,192,255,0.3)]">
+            <span className="text-primary">
               AI INTEGRATION
             </span>
           </motion.h2>
@@ -122,7 +128,7 @@ export default function Skills() {
             {doubledFrontend.map((skill, i) => (
               <div
                 key={i}
-                className="flex items-center gap-3 px-6 py-4 bg-surface-low border border-outline-variant/40 rounded-full whitespace-nowrap group hover:border-primary/40 hover:bg-surface-high transition-all duration-300"
+                className="flex items-center gap-3 px-6 py-4 bg-surface-low border border-outline-variant/50 rounded-full whitespace-nowrap group hover:border-primary/40 hover:bg-surface-high transition-all duration-300"
               >
                 <span className="material-symbols-outlined text-primary text-lg group-hover:scale-110 transition-transform duration-200">
                   {skillIcons[skill] ?? "star"}
@@ -150,7 +156,7 @@ export default function Skills() {
             {doubledBackendAi.map((skill, i) => (
               <div
                 key={i}
-                className="flex items-center gap-3 px-6 py-4 bg-surface-container border border-outline-variant/30 rounded-full whitespace-nowrap group hover:border-secondary/40 hover:bg-surface-high transition-all duration-300"
+                className="flex items-center gap-3 px-6 py-4 bg-surface-container border border-outline-variant/50 rounded-full whitespace-nowrap group hover:border-secondary/40 hover:bg-surface-high transition-all duration-300"
               >
                 <span className="material-symbols-outlined text-secondary text-lg group-hover:scale-110 transition-transform duration-200">
                   {skillIcons[skill] ?? "bolt"}
@@ -178,7 +184,7 @@ export default function Skills() {
             {doubledTools.map((tool, i) => (
               <div
                 key={i}
-                className="flex items-center gap-3 px-6 py-4 bg-surface-lowest border border-outline-variant/20 rounded-full whitespace-nowrap group hover:border-primary/30 hover:bg-surface-low transition-all duration-300"
+                className="flex items-center gap-3 px-6 py-4 bg-surface-lowest border border-outline-variant/40 rounded-full whitespace-nowrap group hover:border-primary/30 hover:bg-surface-low transition-all duration-300"
               >
                 <span className="material-symbols-outlined text-primary/60 text-lg group-hover:text-primary transition-colors duration-200">
                   {tool.icon}

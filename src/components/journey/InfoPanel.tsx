@@ -48,7 +48,7 @@ function AboutContent() {
         <div>
           <h3 className="font-headline font-bold text-base text-foreground">Jebril Aabed</h3>
           <p className="font-label text-xs text-secondary tracking-wider uppercase font-semibold">
-            Frontend Developer
+            Web Developer (MERN Stack) &amp; AI Engineer
           </p>
           <p className="font-label text-[10px] text-on-surface-variant flex items-center gap-1 mt-0.5">
             <span className="material-symbols-outlined text-xs text-primary">location_on</span>
@@ -58,16 +58,15 @@ function AboutContent() {
       </div>
 
       <p className="text-xs sm:text-sm leading-relaxed text-on-surface-variant">
-        Frontend Developer specializing in{" "}
-        <span className="text-secondary font-medium">React.js, Next.js, and TypeScript</span>.
-        I focus on building responsive web applications, modern e-commerce platforms, and
-        user-focused interfaces with clean code and high performance.
+        Web Developer (MERN Stack) &amp; AI Engineer specializing in{" "}
+        <span className="text-secondary font-medium">MongoDB, Express.js, React.js, Node.js, Next.js, and TypeScript</span>.
+        I build scalable full-stack web applications and user-focused interfaces with clean architecture and high performance.
       </p>
 
       <p className="text-xs sm:text-sm leading-relaxed text-on-surface-variant">
-        Experienced in integrating RESTful APIs, authentication, and database-backed services using{" "}
-        <span className="text-primary font-medium">FastAPI, PostgreSQL, Prisma, and Supabase</span>.
-        Familiar with AI workflows and RAG integration using Gemini, LangChain, and ChromaDB.
+        Experienced in RESTful APIs, authentication, and database-backed services using{" "}
+        <span className="text-primary font-medium">Node.js, FastAPI, PostgreSQL, Prisma, and Supabase</span>,
+        alongside engineering AI solutions and RAG workflows with Gemini, LangChain, and ChromaDB.
       </p>
 
       <div>
@@ -133,17 +132,17 @@ function SkillsContent() {
     {
       label: "Backend and Databases",
       icon: "database",
-      color: "text-emerald-400",
-      bg: "bg-emerald-500/10",
-      border: "border-emerald-500/20",
-      skills: ["FastAPI", "PostgreSQL", "Supabase", "Prisma", "REST APIs", "Python", "Docker"],
+      color: "text-primary",
+      bg: "bg-primary/10",
+      border: "border-primary/20",
+      skills: ["Node.js", "Express.js", "MongoDB", "FastAPI", "PostgreSQL", "Supabase", "Prisma", "REST APIs", "Python", "Docker"],
     },
     {
       label: "AI and Additional Interests",
       icon: "neurology",
-      color: "text-purple-400",
-      bg: "bg-purple-500/10",
-      border: "border-purple-500/20",
+      color: "text-secondary",
+      bg: "bg-secondary/10",
+      border: "border-secondary/20",
       skills: ["Google Gemini", "LangChain", "RAG Workflows", "ChromaDB", "AI Integration"],
     },
   ];
@@ -447,7 +446,7 @@ function WorkstationContent({ onClose }: { onClose: () => void }) {
           onClick={() => setActiveTab("architecture")}
           className={`px-3 py-1.5 rounded-lg font-mono text-[11px] uppercase tracking-wider transition-all ${
             activeTab === "architecture"
-              ? "bg-purple-500/20 text-purple-400 border border-purple-500/40 font-bold"
+              ? "bg-primary/20 text-primary border border-primary/40 font-bold"
               : "text-on-surface-variant hover:text-foreground"
           }`}
         >

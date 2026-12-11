@@ -4,11 +4,11 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Jebril Aabed Portfolio',
     short_name: 'Jebril',
-    description: 'Jebril Aabed is a Frontend Developer specialized in building responsive and modern web applications using React and Next.js.',
+    description: 'Jebril Aabed is a Web Developer (MERN Stack) & AI Engineer specialized in building scalable full-stack web applications and AI-integrated systems.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#0a0a0a',
-    theme_color: '#0ea5e9',
+    background_color: '#0B1020',
+    theme_color: '#29DDE0',
     icons: [
       {
         src: '/favicon.ico',

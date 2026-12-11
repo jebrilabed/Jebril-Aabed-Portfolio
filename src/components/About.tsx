@@ -23,7 +23,7 @@ export default function About() {
             {/* Ambient Neon Flare Behind Photo */}
             <div className="absolute -inset-4 bg-gradient-to-tr from-primary/20 via-secondary/10 to-transparent blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
 
-            <div className="relative rounded-3xl overflow-hidden border-2 border-primary/20 aspect-[4/5] shadow-[0_20px_50px_rgba(0,0,0,0.6)] bg-surface-low flex items-center justify-center">
+            <div className="relative rounded-3xl overflow-hidden border border-outline-variant/60 aspect-[4/5] shadow-2xl bg-surface-low flex items-center justify-center">
               <Image
                 src="/My-Photo.jpeg"
                 alt="Jebril Aabed"
@@ -35,39 +35,11 @@ export default function About() {
 
               {/* Bottom Role Banner inside image */}
               <div className="absolute bottom-6 left-6 right-6">
-                <span className="px-3 py-1 rounded-full bg-background/80 backdrop-blur-md border border-white/10 font-label text-secondary text-[10px] tracking-[0.2em] uppercase inline-block">
+                <span className="px-3 py-1 rounded-full bg-background/85 backdrop-blur-md border border-outline-variant/50 font-label text-secondary text-[10px] tracking-[0.2em] uppercase inline-block">
                   {portfolioData.role}
                 </span>
               </div>
             </div>
-
-            {/* Floating Floating Chip 1: Top Right */}
-            <motion.div
-              animate={{ y: [-6, 6, -6] }}
-              transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-              className="absolute -top-4 -right-4 px-4 py-2 rounded-2xl bg-surface-low/90 backdrop-blur-xl border border-primary/30 shadow-2xl flex items-center gap-2 hidden sm:flex"
-            >
-              <span className="material-symbols-outlined text-primary text-base">
-                code
-              </span>
-              <span className="font-label text-xs font-bold text-foreground">
-                Next.js & React
-              </span>
-            </motion.div>
-
-            {/* Floating Chip 2: Bottom Left */}
-            <motion.div
-              animate={{ y: [6, -6, 6] }}
-              transition={{ repeat: Infinity, duration: 5, ease: "easeInOut", delay: 1 }}
-              className="absolute -bottom-4 -left-4 px-4 py-2 rounded-2xl bg-surface-low/90 backdrop-blur-xl border border-secondary/30 shadow-2xl flex items-center gap-2 hidden sm:flex"
-            >
-              <span className="material-symbols-outlined text-secondary text-base">
-                auto_awesome
-              </span>
-              <span className="font-label text-xs font-bold text-foreground">
-                AI Integration
-              </span>
-            </motion.div>
           </motion.div>
 
           {/* Bio Column */}
@@ -87,7 +59,7 @@ export default function About() {
 
             <h2 className="font-headline text-3xl md:text-6xl font-bold tracking-tighter mb-6 md:mb-8 text-foreground leading-tight">
               The Developer Behind <br />
-              The <span className="text-secondary drop-shadow-[0_0_15px_rgba(162,231,255,0.3)]">Code</span>.
+              The <span className="text-secondary">Code</span>.
             </h2>
 
             <div className="space-y-5 text-sm md:text-lg text-on-surface-variant leading-relaxed max-w-2xl">
@@ -97,8 +69,8 @@ export default function About() {
             {/* Key Stats Bento Block */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-10">
               <motion.div
-                whileHover={{ y: -4, borderColor: "rgba(196,192,255,0.4)" }}
-                className="bg-surface-low p-6 rounded-2xl border border-outline-variant/30 hover:shadow-[0_0_30px_rgba(196,192,255,0.12)] transition-all group"
+                whileHover={{ y: -4 }}
+                className="bg-surface-low p-6 rounded-2xl border border-outline-variant/50 hover:border-primary/40 hover:shadow-lg transition-all group"
               >
                 <div className="flex items-center justify-between mb-2">
                   <span className="block font-headline text-4xl font-extrabold text-primary group-hover:scale-105 transition-transform">
@@ -114,8 +86,8 @@ export default function About() {
               </motion.div>
 
               <motion.div
-                whileHover={{ y: -4, borderColor: "rgba(162,231,255,0.4)" }}
-                className="bg-surface-low p-6 rounded-2xl border border-outline-variant/30 hover:shadow-[0_0_30px_rgba(162,231,255,0.12)] transition-all group"
+                whileHover={{ y: -4 }}
+                className="bg-surface-low p-6 rounded-2xl border border-outline-variant/50 hover:border-secondary/40 hover:shadow-lg transition-all group"
               >
                 <div className="flex items-center justify-between mb-2">
                   <span className="block font-headline text-4xl font-extrabold text-secondary group-hover:scale-105 transition-transform">
@@ -138,9 +110,9 @@ export default function About() {
                 download="Jebril-Aabed-Software-Engineer-CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ scale: 1.04, boxShadow: "0 0 25px rgba(162,231,255,0.3)" }}
-                whileTap={{ scale: 0.96 }}
-                className="flex items-center gap-3 px-6 py-3.5 bg-gradient-to-r from-surface-high to-surface-container hover:from-surface-highest hover:to-surface-high text-foreground font-label font-bold tracking-widest uppercase rounded-xl border border-secondary/30 transition-all duration-300 cursor-pointer group shadow-lg"
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                className="flex items-center gap-3 px-6 py-3.5 bg-surface-high hover:bg-surface-highest text-foreground font-label font-bold tracking-widest uppercase rounded-xl border border-secondary/30 hover:border-secondary/50 transition-all duration-300 cursor-pointer group shadow-lg"
                 aria-label="Download Jebril Aabed's CV"
               >
                 <span
@@ -157,9 +129,9 @@ export default function About() {
                   href={portfolioData.socials.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  whileHover={{ scale: 1.1, borderColor: "rgba(196,192,255,0.5)" }}
-                  whileTap={{ scale: 0.92 }}
-                  className="p-3.5 rounded-full bg-surface-container hover:text-primary cursor-pointer transition-all hover:bg-surface-high border border-outline-variant/30 shadow-md"
+                  whileHover={{ scale: 1.08 }}
+                  whileTap={{ scale: 0.94 }}
+                  className="p-3.5 rounded-full bg-surface-container hover:text-primary cursor-pointer transition-all hover:bg-surface-high border border-outline-variant/50 hover:border-primary/40 shadow-md"
                   title="GitHub"
                   aria-label="Visit Jebril Aabed's GitHub profile"
                 >
@@ -172,9 +144,9 @@ export default function About() {
                   href={portfolioData.socials.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  whileHover={{ scale: 1.1, borderColor: "rgba(162,231,255,0.5)" }}
-                  whileTap={{ scale: 0.92 }}
-                  className="p-3.5 rounded-full bg-surface-container hover:text-secondary cursor-pointer transition-all hover:bg-surface-high border border-outline-variant/30 shadow-md"
+                  whileHover={{ scale: 1.08 }}
+                  whileTap={{ scale: 0.94 }}
+                  className="p-3.5 rounded-full bg-surface-container hover:text-secondary cursor-pointer transition-all hover:bg-surface-high border border-outline-variant/50 hover:border-secondary/40 shadow-md"
                   title="LinkedIn"
                   aria-label="Visit Jebril Aabed's LinkedIn profile"
                 >
@@ -185,9 +157,9 @@ export default function About() {
 
                 <motion.a
                   href="#projects"
-                  whileHover={{ scale: 1.1, borderColor: "rgba(196,192,255,0.5)" }}
-                  whileTap={{ scale: 0.92 }}
-                  className="p-3.5 rounded-full bg-surface-container hover:text-primary cursor-pointer transition-all hover:bg-surface-high border border-outline-variant/30 shadow-md"
+                  whileHover={{ scale: 1.08 }}
+                  whileTap={{ scale: 0.94 }}
+                  className="p-3.5 rounded-full bg-surface-container hover:text-primary cursor-pointer transition-all hover:bg-surface-high border border-outline-variant/50 hover:border-primary/40 shadow-md"
                   title="View Projects"
                   aria-label="Scroll to Projects section"
                 >

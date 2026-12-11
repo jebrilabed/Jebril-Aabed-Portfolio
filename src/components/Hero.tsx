@@ -6,17 +6,10 @@ import Link from "next/link";
 import { portfolioData } from "@/data/portfolio";
 
 const ROLES = [
-  "Software Developer",
+  "Web Developer (MERN Stack)",
+  "AI Engineer",
   "Next.js & React Specialist",
-  "AI & RAG Integrator",
-  "Frontend Engineer",
-];
-
-const FLOATING_BADGES = [
-  { text: "<Next.js 15 />", x: "8%", y: "22%", delay: 0 },
-  { text: "TypeScript", x: "85%", y: "25%", delay: 1 },
-  { text: "{ AI: 'Gemini' }", x: "12%", y: "75%", delay: 1.5 },
-  { text: "FastAPI • REST", x: "82%", y: "70%", delay: 0.5 },
+  "RAG & LLM Integrator",
 ];
 
 export default function Hero() {
@@ -37,31 +30,6 @@ export default function Hero() {
       {/* Background Radial Glow Backlight */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-[120px] pointer-events-none" />
-
-      {/* Ambient Floating Tech Badges (Desktop) */}
-      <div className="hidden lg:block absolute inset-0 pointer-events-none overflow-hidden">
-        {FLOATING_BADGES.map((badge, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{
-              opacity: [0.35, 0.7, 0.35],
-              y: [-12, 12, -12],
-              scale: 1,
-            }}
-            transition={{
-              duration: 5 + i,
-              repeat: Infinity,
-              ease: "easeInOut",
-              delay: badge.delay,
-            }}
-            style={{ left: badge.x, top: badge.y }}
-            className="absolute px-3.5 py-1.5 rounded-full bg-surface-low/80 backdrop-blur-md border border-outline-variant/30 text-xs font-label text-secondary tracking-widest uppercase shadow-lg shadow-black/20"
-          >
-            {badge.text}
-          </motion.div>
-        ))}
-      </div>
 
       <div className="container mx-auto px-5 sm:px-6 relative z-10 text-left md:text-center">
         {/* Terminal Status Tag */}
@@ -121,7 +89,7 @@ export default function Hero() {
           <span className="text-secondary italic font-medium">
             fast, scalable, and AI-integrated
           </span>{" "}
-          web applications using Next.js, React, and modern technologies.
+          web applications with the MERN stack, Next.js, and modern AI workflows.
         </motion.p>
 
         {/* Action Buttons */}
@@ -133,9 +101,9 @@ export default function Hero() {
         >
           <motion.a
             href="#projects"
-            whileHover={{ scale: 1.05, boxShadow: "0 0 35px rgba(196,192,255,0.4)" }}
-            whileTap={{ scale: 0.96 }}
-            className="w-full sm:w-auto px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary-container font-label font-bold tracking-widest uppercase rounded-xl transition-all duration-300 text-center flex items-center justify-center gap-2 cursor-pointer shadow-lg"
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.97 }}
+            className="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary-container text-primary-foreground font-label font-bold tracking-widest uppercase rounded-xl transition-all duration-300 text-center flex items-center justify-center gap-2 cursor-pointer shadow-lg"
           >
             <span>View My Work</span>
             <span className="material-symbols-outlined text-sm">rocket_launch</span>
@@ -143,9 +111,9 @@ export default function Hero() {
 
           <motion.a
             href="#contact"
-            whileHover={{ scale: 1.05, borderColor: "rgba(162,231,255,0.6)" }}
-            whileTap={{ scale: 0.96 }}
-            className="w-full sm:w-auto px-8 py-4 bg-surface-low/80 backdrop-blur-md border border-outline-variant text-foreground font-label font-bold tracking-widest uppercase rounded-xl hover:bg-surface-high transition-all duration-300 text-center flex items-center justify-center gap-2 cursor-pointer"
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.97 }}
+            className="w-full sm:w-auto px-8 py-4 bg-surface-low/90 backdrop-blur-md border border-outline-variant hover:border-primary/50 text-foreground font-label font-bold tracking-widest uppercase rounded-xl hover:bg-surface-high transition-all duration-300 text-center flex items-center justify-center gap-2 cursor-pointer"
           >
             <span>Contact Me</span>
             <span className="material-symbols-outlined text-sm text-secondary">chat</span>
