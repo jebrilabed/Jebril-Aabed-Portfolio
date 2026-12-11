@@ -51,7 +51,7 @@ export default function Projects() {
             </p>
           </div>
           <h2 className="font-headline text-4xl sm:text-5xl md:text-7xl font-extrabold uppercase tracking-tight">
-            Featured <span className="text-secondary drop-shadow-[0_0_15px_rgba(162,231,255,0.3)]">Work</span>
+            Featured <span className="text-secondary">Work</span>
           </h2>
         </div>
 
@@ -86,7 +86,7 @@ export default function Projects() {
               {isActive && (
                 <motion.div
                   layoutId="projectTabIndicator"
-                  className="absolute inset-0 bg-primary/15 border border-primary/30 rounded-xl shadow-[0_0_15px_rgba(196,192,255,0.2)]"
+                  className="absolute inset-0 bg-primary/12 border border-primary/30 rounded-xl"
                   transition={{ type: "spring", stiffness: 450, damping: 32 }}
                 />
               )}
@@ -123,7 +123,7 @@ export default function Projects() {
           {filteredProjects.map((project, index) => (
             <div
               key={project.name}
-              className="group relative flex flex-col justify-between p-6 rounded-3xl bg-surface-low/80 backdrop-blur-xl border border-outline-variant/30 hover:border-primary/40 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(0,0,0,0.4)]"
+              className="group relative flex flex-col justify-between p-6 rounded-3xl bg-surface-low/90 backdrop-blur-xl border border-outline-variant/50 hover:border-primary/40 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
             >
               <div>
                 {/* Project Header: Number and Category */}
@@ -165,20 +165,20 @@ export default function Projects() {
 
                   {/* Mobile-only tap hint – hidden on md+ */}
                   {project.liveDemo && (
-                    <div className="md:hidden absolute top-3 right-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/10 pointer-events-none">
+                    <div className="md:hidden absolute top-3 right-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-background/85 backdrop-blur-md border border-outline-variant/40 pointer-events-none">
                       <span className="material-symbols-outlined text-xs text-secondary">open_in_new</span>
                       <span className="font-label text-[10px] text-secondary uppercase tracking-wider">اضغط للمشاهدة</span>
                     </div>
                   )}
 
                   {/* Overlay Quick Actions on Hover (desktop) */}
-                  <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3 backdrop-blur-xs">
+                  <div className="absolute inset-0 bg-background/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3 backdrop-blur-xs">
                     {project.liveDemo && (
                       <a
                         href={project.liveDemo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-4 py-2 rounded-xl bg-secondary text-primary-foreground font-label text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:scale-105 transition-transform"
+                        className="px-4 py-2 rounded-xl bg-primary text-primary-foreground font-label text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:scale-105 transition-transform"
                         aria-label={`Open live demo of ${project.name}`}
                       >
                         <span className="material-symbols-outlined text-sm">open_in_new</span>
@@ -190,7 +190,7 @@ export default function Projects() {
                         href={project.githubLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-4 py-2 rounded-xl bg-surface-high/90 text-foreground border border-white/10 font-label text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:scale-105 transition-transform"
+                        className="px-4 py-2 rounded-xl bg-surface-high/95 text-foreground border border-outline-variant/50 font-label text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:scale-105 transition-transform"
                         aria-label={`View GitHub repo of ${project.name}`}
                       >
                         <span className="material-symbols-outlined text-sm">terminal</span>
@@ -204,13 +204,13 @@ export default function Projects() {
                     {project.tags.slice(0, 4).map((tag) => (
                       <span
                         key={tag}
-                        className="px-2.5 py-0.5 bg-background/80 backdrop-blur-md text-[10px] font-label text-primary rounded-md border border-primary/20 uppercase"
+                        className="px-2.5 py-0.5 bg-background/85 backdrop-blur-md text-[10px] font-label text-primary rounded-md border border-primary/25 uppercase"
                       >
                         {tag}
                       </span>
                     ))}
                     {project.tags.length > 4 && (
-                      <span className="px-2 py-0.5 bg-background/80 backdrop-blur-md text-[10px] font-label text-on-surface-variant/80 rounded-md border border-white/10">
+                      <span className="px-2 py-0.5 bg-background/85 backdrop-blur-md text-[10px] font-label text-on-surface-variant/90 rounded-md border border-outline-variant/40">
                         +{project.tags.length - 4}
                       </span>
                     )}

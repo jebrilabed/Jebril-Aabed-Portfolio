@@ -164,7 +164,7 @@ export default function ChatMessageItem({ message }: ChatMessageItemProps) {
           dir={isRTL ? "rtl" : "ltr"}
           className={`p-3.5 rounded-2xl ${
             isUser
-              ? "bg-primary-container/20 text-foreground border border-primary/30 rounded-tr-sm shadow-[0_2px_12px_rgba(196,192,255,0.08)]"
+              ? "bg-primary/15 text-foreground border border-primary/30 rounded-tr-sm shadow-sm"
               : "bg-surface-container text-foreground/90 border border-outline-variant/30 rounded-tl-sm shadow-md"
           } text-[12.5px] leading-relaxed break-words`}
         >

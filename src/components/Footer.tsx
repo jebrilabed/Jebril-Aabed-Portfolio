@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="flex flex-col items-center md:items-start">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            <span className="text-primary font-bold font-headline uppercase tracking-tighter text-xl drop-shadow-[0_0_8px_rgba(196,192,255,0.4)]">
+            <span className="text-primary font-bold font-headline uppercase tracking-tighter text-xl">
               {portfolioData.name.toUpperCase()}
             </span>
           </div>
@@ -51,7 +51,7 @@ export default function Footer() {
             href={portfolioData.socials.whatsapp}
             target="_blank"
             whileHover={{ y: -2 }}
-            className="text-on-surface-variant hover:text-emerald-400 transition-colors flex items-center gap-1.5"
+            className="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1.5"
             aria-label="Message Jebril Aabed on WhatsApp"
           >
             <span className="material-symbols-outlined text-sm">chat</span>

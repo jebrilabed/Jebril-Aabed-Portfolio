@@ -34,7 +34,7 @@ export default function FloatingButton({ onClick, isOpen }: FloatingButtonProps)
         onClick={onClick}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        className="group relative w-14 h-14 rounded-2xl bg-gradient-to-tr from-surface-low via-surface-container to-surface-high border border-primary/40 hover:border-primary text-foreground shadow-[var(--floating-button-shadow)] hover:shadow-[0_8px_35px_rgba(196,192,255,0.35)] transition-all duration-300 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-primary/60 cursor-pointer overflow-hidden"
+        className="group relative w-14 h-14 rounded-2xl bg-surface-low border border-primary/40 hover:border-primary text-foreground shadow-[var(--floating-button-shadow)] hover:shadow-xl transition-all duration-300 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-primary/60 cursor-pointer overflow-hidden"
         aria-label={isOpen ? "Close AI Assistant" : "Open AI Assistant"}
         aria-expanded={isOpen}
       >
@@ -59,7 +59,7 @@ export default function FloatingButton({ onClick, isOpen }: FloatingButtonProps)
 
         {/* Online Indicator Badge */}
         {!isOpen && (
-          <span className="absolute top-2.5 right-2.5 w-2.5 h-2.5 rounded-full bg-emerald-400 border-2 border-surface-lowest shadow-[0_0_8px_#34d399]" />
+          <span className="absolute top-2.5 right-2.5 w-2.5 h-2.5 rounded-full bg-emerald-400 border-2 border-surface-lowest" />
         )}
       </button>
     </div>

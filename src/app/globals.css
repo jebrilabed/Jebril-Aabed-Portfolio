@@ -25,69 +25,70 @@
   --color-outline-variant: var(--border);
   
   --font-headline: var(--font-manrope);
-  --font-body: var(--font-inter);
-  --font-label: var(--font-space-grotesk);
+  --font-body: var(--font-ibm-plex-sans);
+  --font-label: var(--font-jetbrains-mono);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
 :root,
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --background: #131318;
-  --foreground: #e4e1e9;
-  --surface: #131318;
-  --surface-secondary: #1b1b20;
-  --card: #1f1f25;
-  --border: rgba(70, 69, 85, 0.15);
-  --muted: #1b1b20;
-  --muted-foreground: #c7c4d8;
-  --primary: #c4c0ff;
-  --primary-foreground: #131318;
-  --primary-container: #8781ff;
-  --on-primary-container: #1b0091;
-  --secondary: #a2e7ff;
-  --secondary-fixed-dim: #3cd7ff;
-  --accent: #a2e7ff;
-  --surface-lowest: #0e0e13;
-  --surface-low: #1b1b20;
-  --surface-container: #1f1f25;
-  --surface-high: #2a292f;
-  --surface-highest: #35343a;
-  --grid-line: rgba(196, 192, 255, 0.05);
-  --glass-background: rgba(19, 19, 24, 0.6);
-  --glow-text-shadow: 0 0 15px rgba(196, 192, 255, 0.4);
-  --metallic-glow: linear-gradient(135deg, #c4c0ff 0%, #8781ff 100%);
-  --chat-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), 0 0 30px rgba(196, 192, 255, 0.15);
-  --floating-button-shadow: 0 8px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(196, 192, 255, 0.2);
+  --background: #0B1020;
+  --foreground: #F4F4F8;
+  --surface: #0B1020;
+  --surface-secondary: #10172B;
+  --card: #10172B;
+  --border: rgba(146, 153, 170, 0.16);
+  --muted: #10172B;
+  --muted-foreground: #9299AA;
+  --primary: #29DDE0;
+  --primary-foreground: #0B1020;
+  --primary-container: #1CB8BC;
+  --on-primary-container: #06131A;
+  --secondary: #FFAD24;
+  --secondary-fixed-dim: #FFAD24;
+  --accent: #FFAD24;
+  --surface-lowest: #080C18;
+  --surface-low: #10172B;
+  --surface-container: #131B33;
+  --surface-high: #192340;
+  --surface-highest: #202D4F;
+  --grid-line: rgba(41, 221, 224, 0.04);
+  --glass-background: rgba(11, 16, 32, 0.84);
+  --glow-text-shadow: 0 0 18px rgba(41, 221, 224, 0.18);
+  --metallic-glow: linear-gradient(135deg, #29DDE0 0%, #1CB8BC 100%);
+  --chat-shadow: 0 20px 50px rgba(4, 7, 16, 0.72), 0 0 0 1px rgba(41, 221, 224, 0.12);
+  --floating-button-shadow: 0 10px 28px rgba(4, 7, 16, 0.6), 0 0 0 1px rgba(41, 221, 224, 0.22);
 }
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --background: #f7f6fa;
-  --foreground: #24222b;
-  --surface: #f7f6fa;
-  --surface-secondary: #efedf4;
-  --card: #ffffff;
-  --border: rgba(79, 72, 96, 0.24);
-  --muted: #eeecf3;
-  --muted-foreground: #625e6d;
-  --primary: #594bc6;
-  --primary-foreground: #ffffff;
-  --primary-container: #7165dc;
-  --on-primary-container: #ffffff;
-  --secondary: #08748c;
-  --secondary-fixed-dim: #08748c;
-  --accent: #08748c;
-  --surface-lowest: #efedf4;
-  --surface-low: #ffffff;
-  --surface-container: #f2f0f7;
-  --surface-high: #e8e5ef;
-  --surface-highest: #dedbe8;
-  --grid-line: rgba(89, 75, 198, 0.055);
-  --glass-background: rgba(255, 255, 255, 0.78);
-  --glow-text-shadow: 0 0 18px rgba(89, 75, 198, 0.16);
-  --metallic-glow: linear-gradient(135deg, #594bc6 0%, #7165dc 100%);
-  --chat-shadow: 0 18px 48px rgba(35, 29, 57, 0.18), 0 0 24px rgba(89, 75, 198, 0.08);
-  --floating-button-shadow: 0 8px 30px rgba(35, 29, 57, 0.2), 0 0 20px rgba(89, 75, 198, 0.12);
+  --background: #F4F6FA;
+  --foreground: #0B1020;
+  --surface: #F4F6FA;
+  --surface-secondary: #EAEFF7;
+  --card: #FFFFFF;
+  --border: rgba(16, 23, 43, 0.14);
+  --muted: #EAEFF7;
+  --muted-foreground: #525B70;
+  --primary: #0B8F94;
+  --primary-foreground: #FFFFFF;
+  --primary-container: #13A7AC;
+  --on-primary-container: #FFFFFF;
+  --secondary: #C87A00;
+  --secondary-fixed-dim: #C87A00;
+  --accent: #C87A00;
+  --surface-lowest: #E9EEF6;
+  --surface-low: #FFFFFF;
+  --surface-container: #F0F3F9;
+  --surface-high: #E2E8F2;
+  --surface-highest: #D5DCEA;
+  --grid-line: rgba(11, 16, 32, 0.045);
+  --glass-background: rgba(255, 255, 255, 0.86);
+  --glow-text-shadow: 0 0 12px rgba(11, 143, 148, 0.12);
+  --metallic-glow: linear-gradient(135deg, #0B8F94 0%, #13A7AC 100%);
+  --chat-shadow: 0 18px 48px rgba(11, 16, 32, 0.14), 0 0 0 1px rgba(11, 16, 32, 0.08);
+  --floating-button-shadow: 0 8px 28px rgba(11, 16, 32, 0.16), 0 0 0 1px rgba(11, 143, 148, 0.18);
 }
 
 @layer base {

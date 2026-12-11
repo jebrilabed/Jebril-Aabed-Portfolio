@@ -59,31 +59,31 @@ export async function POST(req: NextRequest) {
         reply_to: email, // replying in your inbox goes back to the sender
         subject: `New message from ${name} — Jebril Aabed Portfolio`,
         html: `
-          <div style="font-family: 'DM Sans', sans-serif; max-width: 560px; margin: 0 auto; padding: 2rem; background: #fff;">
-            <div style="border-bottom: 3px solid #6B21E8; padding-bottom: 1rem; margin-bottom: 1.5rem;">
-              <h2 style="margin: 0; font-size: 1.5rem; color: #0a0a0a;">New Contact Form Submission</h2>
-              <p style="margin: 0.25rem 0 0; color: #6b7280; font-size: 0.9rem;">via Jebril Aabed Portfolio</p>
+          <div style="font-family: 'IBM Plex Sans', sans-serif; max-width: 560px; margin: 0 auto; padding: 2rem; background: #fff;">
+            <div style="border-bottom: 3px solid #29DDE0; padding-bottom: 1rem; margin-bottom: 1.5rem;">
+              <h2 style="margin: 0; font-size: 1.5rem; color: #0B1020;">New Contact Form Submission</h2>
+              <p style="margin: 0.25rem 0 0; color: #525B70; font-size: 0.9rem;">via Jebril Aabed Portfolio</p>
             </div>
 
             <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
               <tr>
-                <td style="padding: 0.6rem 0; color: #9ca3af; font-size: 0.85rem; width: 80px; vertical-align: top;">Name</td>
-                <td style="padding: 0.6rem 0; font-weight: 600; color: #0a0a0a;">${name}</td>
+                <td style="padding: 0.6rem 0; color: #9299AA; font-size: 0.85rem; width: 80px; vertical-align: top;">Name</td>
+                <td style="padding: 0.6rem 0; font-weight: 600; color: #0B1020;">${name}</td>
               </tr>
               <tr>
-                <td style="padding: 0.6rem 0; color: #9ca3af; font-size: 0.85rem; vertical-align: top;">Email</td>
-                <td style="padding: 0.6rem 0; font-weight: 600; color: #6B21E8;">
-                  <a href="mailto:${email}" style="color: #6B21E8;">${email}</a>
+                <td style="padding: 0.6rem 0; color: #9299AA; font-size: 0.85rem; vertical-align: top;">Email</td>
+                <td style="padding: 0.6rem 0; font-weight: 600; color: #0B8F94;">
+                  <a href="mailto:${email}" style="color: #0B8F94;">${email}</a>
                 </td>
               </tr>
             </table>
 
-            <div style="background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1.25rem;">
-              <p style="margin: 0 0 0.5rem; color: #9ca3af; font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Message</p>
-              <p style="margin: 0; color: #374151; line-height: 1.7; white-space: pre-wrap;">${message}</p>
+            <div style="background: #F4F6FA; border: 1px solid #E2E8F2; border-radius: 10px; padding: 1.25rem;">
+              <p style="margin: 0 0 0.5rem; color: #9299AA; font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Message</p>
+              <p style="margin: 0; color: #10172B; line-height: 1.7; white-space: pre-wrap;">${message}</p>
             </div>
 
-            <p style="margin-top: 2rem; font-size: 0.78rem; color: #9ca3af; text-align: center;">
+            <p style="margin-top: 2rem; font-size: 0.78rem; color: #9299AA; text-align: center;">
               Sent from jebrilaabed.com · Reply to this email to respond directly to ${name}
             </p>
           </div>

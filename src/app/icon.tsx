@@ -16,14 +16,13 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #131318 0%, #1c1a35 100%)",
+          background: "linear-gradient(135deg, #0B1020 0%, #10172B 100%)",
           borderRadius: 8,
-          border: "1.5px solid #8781ff",
-          boxShadow: "0 0 10px rgba(135,129,255,0.4)",
+          border: "1.5px solid #29DDE0",
           position: "relative",
         }}
       >
-        {/* Glowing dot */}
+        {/* Accent dot */}
         <div
           style={{
             position: "absolute",
@@ -32,8 +31,7 @@ export default function Icon() {
             width: 4,
             height: 4,
             borderRadius: "50%",
-            background: "#3cd7ff",
-            boxShadow: "0 0 6px #3cd7ff",
+            background: "#FFAD24",
           }}
         />
         {/* Monogram */}
@@ -42,7 +40,7 @@ export default function Icon() {
             fontSize: 16,
             fontWeight: 900,
             fontFamily: "system-ui, -apple-system, sans-serif",
-            background: "linear-gradient(135deg, #c4c0ff 0%, #a2e7ff 100%)",
+            background: "linear-gradient(135deg, #F4F4F8 0%, #29DDE0 100%)",
             backgroundClip: "text",
             color: "transparent",
             letterSpacing: "-0.5px",

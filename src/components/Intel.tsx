@@ -18,74 +18,74 @@ const INSTITUTION_CONFIG: Record<string, InstitutionMeta> = {
   Anthropic: {
     initials: "AN",
     icon: "psychology",
-    borderHover: "hover:border-amber-400/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(251,191,36,0.12)]",
-    badgeBg: "bg-amber-500/10",
-    badgeText: "text-amber-300",
-    badgeBorder: "border-amber-500/20",
+    borderHover: "hover:border-secondary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-secondary/10",
+    badgeText: "text-secondary",
+    badgeBorder: "border-secondary/25",
   },
   LangChain: {
     initials: "LC",
     icon: "link",
-    borderHover: "hover:border-emerald-400/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(52,211,153,0.12)]",
-    badgeBg: "bg-emerald-500/10",
-    badgeText: "text-emerald-300",
-    badgeBorder: "border-emerald-500/20",
+    borderHover: "hover:border-primary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-primary/10",
+    badgeText: "text-primary",
+    badgeBorder: "border-primary/25",
   },
   Meta: {
     initials: "M",
     icon: "hub",
-    borderHover: "hover:border-blue-400/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(96,165,250,0.12)]",
-    badgeBg: "bg-blue-500/10",
-    badgeText: "text-blue-300",
-    badgeBorder: "border-blue-500/20",
+    borderHover: "hover:border-primary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-primary/10",
+    badgeText: "text-primary",
+    badgeBorder: "border-primary/25",
   },
   IEEE: {
     initials: "IE",
     icon: "code",
-    borderHover: "hover:border-sky-400/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(56,189,248,0.12)]",
-    badgeBg: "bg-sky-500/10",
-    badgeText: "text-sky-300",
-    badgeBorder: "border-sky-500/20",
+    borderHover: "hover:border-primary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-primary/10",
+    badgeText: "text-primary",
+    badgeBorder: "border-primary/25",
   },
   Scrimba: {
     initials: "SC",
     icon: "rocket_launch",
-    borderHover: "hover:border-secondary/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(162,231,255,0.12)]",
-    badgeBg: "bg-secondary/10",
-    badgeText: "text-secondary",
-    badgeBorder: "border-secondary/20",
+    borderHover: "hover:border-primary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-primary/10",
+    badgeText: "text-primary",
+    badgeBorder: "border-primary/25",
   },
   Udemy: {
     initials: "U",
     icon: "school",
-    borderHover: "hover:border-primary/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(196,192,255,0.12)]",
-    badgeBg: "bg-primary/10",
-    badgeText: "text-primary",
-    badgeBorder: "border-primary/20",
+    borderHover: "hover:border-secondary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-secondary/10",
+    badgeText: "text-secondary",
+    badgeBorder: "border-secondary/25",
   },
   DataCamp: {
     initials: "DC",
     icon: "psychology",
-    borderHover: "hover:border-emerald-400/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(52,211,153,0.12)]",
-    badgeBg: "bg-emerald-500/10",
-    badgeText: "text-emerald-300",
-    badgeBorder: "border-emerald-500/20",
+    borderHover: "hover:border-primary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-primary/10",
+    badgeText: "text-primary",
+    badgeBorder: "border-primary/25",
   },
   TAQAT: {
     initials: "TQ",
     icon: "auto_awesome",
-    borderHover: "hover:border-amber-400/40",
-    glowHover: "group-hover:shadow-[0_0_30px_rgba(251,191,36,0.12)]",
-    badgeBg: "bg-amber-500/10",
-    badgeText: "text-amber-300",
-    badgeBorder: "border-amber-500/20",
+    borderHover: "hover:border-secondary/40",
+    glowHover: "group-hover:shadow-lg",
+    badgeBg: "bg-secondary/10",
+    badgeText: "text-secondary",
+    badgeBorder: "border-secondary/25",
   },
 };
 
@@ -93,7 +93,7 @@ const DEFAULT_META: InstitutionMeta = {
   initials: "CR",
   icon: "workspace_premium",
   borderHover: "hover:border-primary/40",
-  glowHover: "group-hover:shadow-[0_0_30px_rgba(196,192,255,0.12)]",
+  glowHover: "group-hover:shadow-lg",
   badgeBg: "bg-primary/10",
   badgeText: "text-primary",
   badgeBorder: "border-primary/20",
@@ -186,7 +186,7 @@ function SpotlightCard({ cert, index }: { cert: CertItem; index: number }) {
       <div
         className="pointer-events-none absolute -inset-px rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
         style={{
-          background: `radial-gradient(350px circle at ${mousePos.x}px ${mousePos.y}px, rgba(196, 192, 255, 0.08), transparent 60%)`,
+          background: `radial-gradient(350px circle at ${mousePos.x}px ${mousePos.y}px, rgba(41, 221, 224, 0.07), transparent 60%)`,
         }}
       />
 
@@ -362,16 +362,16 @@ export default function Intel() {
           className="flex items-center gap-4 bg-surface-low/80 backdrop-blur-md px-5 py-3 rounded-2xl border border-outline-variant/30"
         >
           <div className="flex -space-x-2">
-            <span className="w-8 h-8 rounded-full bg-blue-500/20 border border-blue-500/40 flex items-center justify-center text-[10px] font-bold text-blue-300">
+            <span className="w-8 h-8 rounded-full bg-primary/15 border border-primary/35 flex items-center justify-center text-[10px] font-bold text-primary">
               M
             </span>
-            <span className="w-8 h-8 rounded-full bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-[10px] font-bold text-amber-300">
+            <span className="w-8 h-8 rounded-full bg-secondary/15 border border-secondary/35 flex items-center justify-center text-[10px] font-bold text-secondary">
               AN
             </span>
-            <span className="w-8 h-8 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-[10px] font-bold text-emerald-300">
+            <span className="w-8 h-8 rounded-full bg-primary/15 border border-primary/35 flex items-center justify-center text-[10px] font-bold text-primary">
               LC
             </span>
-            <span className="w-8 h-8 rounded-full bg-sky-500/20 border border-sky-500/40 flex items-center justify-center text-[10px] font-bold text-sky-300">
+            <span className="w-8 h-8 rounded-full bg-surface-container border border-outline-variant/50 flex items-center justify-center text-[10px] font-bold text-foreground">
               IE
             </span>
           </div>
@@ -477,14 +477,14 @@ export default function Intel() {
                 key={tab.key}
                 onClick={() => setActiveTab(tab.key)}
                 className={`relative px-4 py-2.5 rounded-xl font-label text-xs tracking-wider uppercase transition-all duration-300 flex items-center gap-2 shrink-0 cursor-pointer ${
-                  isActive ? "text-primary-container font-bold" : "text-on-surface-variant hover:text-foreground"
+                  isActive ? "text-primary font-bold" : "text-on-surface-variant hover:text-foreground"
                 }`}
                 aria-label={`Filter by ${tab.label}`}
               >
                 {isActive && (
                   <motion.div
                     layoutId="intelTabIndicator"
-                    className="absolute inset-0 bg-primary/15 border border-primary/30 rounded-xl shadow-[0_0_15px_rgba(196,192,255,0.2)]"
+                    className="absolute inset-0 bg-primary/12 border border-primary/30 rounded-xl"
                     transition={{ type: "spring", stiffness: 400, damping: 30 }}
                   />
                 )}

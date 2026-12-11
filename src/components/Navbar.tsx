@@ -94,7 +94,7 @@ export default function Navbar() {
       {/* Dynamic Scroll Progress Bar */}
       <motion.div
         style={{ scaleX: scrollYProgress, transformOrigin: "0%" }}
-        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-primary via-secondary to-primary shadow-[0_0_10px_rgba(162,231,255,0.7)] pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-primary via-primary-container to-secondary pointer-events-none"
       />
 
       <div className="flex justify-between items-center px-6 md:px-12 max-w-7xl mx-auto">
@@ -108,7 +108,7 @@ export default function Navbar() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
             </span>
-            <h1 className="text-xl font-bold tracking-tighter text-primary drop-shadow-[0_0_8px_rgba(196,192,255,0.4)] font-headline uppercase whitespace-nowrap hidden sm:block group-hover:text-secondary transition-colors">
+            <h1 className="text-xl font-bold tracking-tighter text-primary font-headline uppercase whitespace-nowrap hidden sm:block group-hover:text-secondary transition-colors">
               {portfolioData.name}
             </h1>
           </a>
@@ -134,7 +134,7 @@ export default function Navbar() {
                 {isActive && (
                   <motion.div
                     layoutId="activeNav"
-                    className="absolute -bottom-1 left-0 w-full h-0.5 bg-primary rounded-full shadow-[0_0_10px_rgba(196,192,255,0.6)]"
+                    className="absolute -bottom-1 left-0 w-full h-0.5 bg-primary rounded-full"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -148,7 +148,7 @@ export default function Navbar() {
           <ThemeToggle />
           <Link
             href="/journey"
-            className="flex items-center gap-1.5 px-4 py-2 bg-secondary/10 hover:bg-secondary/20 text-secondary border border-secondary/30 rounded-full font-label text-[10px] tracking-[0.15em] uppercase transition-all duration-300 shadow-[0_0_15px_rgba(162,231,255,0.15)]"
+            className="flex items-center gap-1.5 px-4 py-2 bg-secondary/10 hover:bg-secondary/15 text-secondary border border-secondary/30 rounded-full font-label text-[10px] tracking-[0.15em] uppercase transition-all duration-300"
           >
             <span className="text-xs">🎮</span>
             Pixel Journey
@@ -158,9 +158,9 @@ export default function Navbar() {
             href="#contact"
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
-            whileHover={{ scale: 1.05, boxShadow: "0 0 25px rgba(196,192,255,0.3)" }}
-            whileTap={{ scale: 0.95 }}
-            className="flex items-center gap-2 px-5 py-2.5 bg-primary/10 text-primary border border-primary/20 rounded-full font-label text-[10px] tracking-[0.2em] uppercase transition-all duration-300 cursor-pointer"
+            whileHover={{ scale: 1.04 }}
+            whileTap={{ scale: 0.96 }}
+            className="flex items-center gap-2 px-5 py-2.5 bg-primary/10 hover:bg-primary/15 text-primary border border-primary/30 rounded-full font-label text-[10px] tracking-[0.2em] uppercase transition-all duration-300 cursor-pointer"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
             Hire Me
@@ -222,7 +222,7 @@ export default function Navbar() {
                       {isActive && (
                         <motion.div
                           layoutId="activeDot"
-                          className="w-3 h-3 bg-primary rounded-full shadow-[0_0_15px_rgba(196,192,255,1)]"
+                          className="w-2.5 h-2.5 bg-primary rounded-full"
                         />
                       )}
                     </motion.a>
@@ -233,7 +233,7 @@ export default function Navbar() {
                 <Link
                   href="/journey"
                   onClick={handleLinkClick}
-                  className="mt-3 flex items-center justify-between p-3.5 rounded-2xl bg-secondary/10 border border-secondary/30 text-secondary font-label text-xs uppercase tracking-widest font-bold shadow-[0_0_20px_rgba(162,231,255,0.15)]"
+                  className="mt-3 flex items-center justify-between p-3.5 rounded-2xl bg-secondary/10 border border-secondary/30 text-secondary font-label text-xs uppercase tracking-widest font-bold"
                 >
                   <span className="flex items-center gap-2">
                     <span className="text-base">🎮</span>
@@ -251,7 +251,7 @@ export default function Navbar() {
                   transition={{ delay: 0.5 }}
                   className="flex items-center gap-3"
                 >
-                  <span className="w-2 h-2 bg-secondary rounded-full animate-pulse shadow-[0_0_10px_rgba(162,231,255,0.8)]" />
+                  <span className="w-2 h-2 bg-secondary rounded-full animate-pulse" />
                   <p className="font-label text-[10px] tracking-widest uppercase text-secondary">
                     Available for new projects
                   </p>
@@ -263,7 +263,7 @@ export default function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.6 }}
                   onClick={handleLinkClick}
-                  className="block w-full py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary-container font-headline font-bold uppercase tracking-[0.2em] text-center rounded-2xl shadow-[0_15px_40px_rgba(196,192,255,0.2)]"
+                  className="block w-full py-5 bg-primary text-primary-foreground font-headline font-bold uppercase tracking-[0.2em] text-center rounded-2xl shadow-lg"
                 >
                   Let&apos;s Talk
                 </motion.a>

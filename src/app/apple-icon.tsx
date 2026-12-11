@@ -16,9 +16,9 @@ export default function AppleIcon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #131318 0%, #1c1a35 100%)",
+          background: "linear-gradient(135deg, #0B1020 0%, #10172B 100%)",
           borderRadius: 40,
-          border: "6px solid #8781ff",
+          border: "6px solid #29DDE0",
           position: "relative",
         }}
       >
@@ -30,8 +30,7 @@ export default function AppleIcon() {
             width: 22,
             height: 22,
             borderRadius: "50%",
-            background: "#3cd7ff",
-            boxShadow: "0 0 20px #3cd7ff",
+            background: "#FFAD24",
           }}
         />
         <span
@@ -39,7 +38,7 @@ export default function AppleIcon() {
             fontSize: 92,
             fontWeight: 900,
             fontFamily: "system-ui, -apple-system, sans-serif",
-            background: "linear-gradient(135deg, #c4c0ff 0%, #a2e7ff 100%)",
+            background: "linear-gradient(135deg, #F4F4F8 0%, #29DDE0 100%)",
             backgroundClip: "text",
             color: "transparent",
             letterSpacing: "-2px",

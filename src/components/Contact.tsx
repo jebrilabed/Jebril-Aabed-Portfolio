@@ -79,15 +79,15 @@ export default function Contact() {
       val: portfolioData.email,
       href: `https://mail.google.com/mail/?view=cm&to=${portfolioData.email}`,
       icon: "mail",
-      color: "text-rose-400 group-hover:bg-rose-500/20",
-      accent: "hover:border-rose-400/40",
+      color: "text-primary group-hover:bg-primary/15",
+      accent: "hover:border-primary/40",
     },
     {
       title: "LinkedIn",
       val: "Jebril Aabed",
       href: portfolioData.socials.linkedin,
       icon: "hub",
-      color: "text-secondary group-hover:bg-secondary/20",
+      color: "text-secondary group-hover:bg-secondary/15",
       accent: "hover:border-secondary/40",
     },
     {
@@ -95,16 +95,16 @@ export default function Contact() {
       val: portfolioData.phone || "+972 593-478-714",
       href: portfolioData.socials.whatsapp,
       icon: "chat",
-      color: "text-emerald-400 group-hover:bg-emerald-500/20",
-      accent: "hover:border-emerald-400/40",
+      color: "text-primary group-hover:bg-primary/15",
+      accent: "hover:border-primary/40",
     },
     {
       title: "Location",
       val: portfolioData.location || "Gaza, Palestine",
       href: "https://maps.google.com/?q=Gaza",
       icon: "pin_drop",
-      color: "text-amber-400 group-hover:bg-amber-500/20",
-      accent: "hover:border-amber-400/40",
+      color: "text-secondary group-hover:bg-secondary/15",
+      accent: "hover:border-secondary/40",
     },
   ];
 
@@ -254,9 +254,9 @@ export default function Contact() {
             <motion.button
               type="submit"
               disabled={isLoading || status === "success"}
-              whileHover={{ scale: 1.02, boxShadow: "0 0 30px rgba(196,192,255,0.3)" }}
-              whileTap={{ scale: 0.98 }}
-              className="w-full py-4.5 bg-gradient-to-r from-primary to-primary-container text-on-primary-container font-headline font-bold uppercase tracking-widest rounded-xl transition-all duration-300 disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2 cursor-pointer shadow-lg"
+              whileHover={{ scale: 1.015 }}
+              whileTap={{ scale: 0.985 }}
+              className="w-full py-4.5 bg-primary hover:bg-primary-container text-primary-foreground font-headline font-bold uppercase tracking-widest rounded-xl transition-all duration-300 disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2 cursor-pointer shadow-lg"
             >
               {status === "loading" ? (
                 <>

@@ -29,7 +29,7 @@ export default function DevelopmentNotice() {
         className="max-w-2xl w-full glass-panel border border-primary/20 rounded-[2.5rem] p-8 md:p-16 text-center relative z-10 shadow-2xl"
       >
         <div className="mb-10 relative inline-block">
-          <div className="w-24 h-24 rounded-3xl bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center mx-auto border border-primary/30 shadow-[0_0_30px_rgba(196,192,255,0.2)]">
+          <div className="w-24 h-24 rounded-3xl bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center mx-auto border border-primary/30 shadow-lg">
             <span className="material-symbols-outlined text-5xl text-primary animate-spin-slow">
               settings
             </span>
@@ -37,7 +37,7 @@ export default function DevelopmentNotice() {
           <motion.div 
             animate={{ scale: [1, 1.2, 1] }}
             transition={{ repeat: Infinity, duration: 2 }}
-            className="absolute -top-1 -right-1 w-4 h-4 bg-secondary rounded-full shadow-[0_0_15px_#a2e7ff]" 
+            className="absolute -top-1 -right-1 w-4 h-4 bg-secondary rounded-full shadow-md"
           />
         </div>
 
